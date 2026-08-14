@@ -1,0 +1,27 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Data / knowledge base
+data/
+
+# Documents
+*.pptx
+*.pdf
+*.docx
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local databases / indexes
+chroma/
+chroma_db/
+*.pkl
+
+# IDE
+.vscode/
+.idea/

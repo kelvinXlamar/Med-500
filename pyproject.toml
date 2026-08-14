@@ -1,0 +1,17 @@
+[project]
+name = "med-500"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "chromadb>=1.5.9",
+    "dotenv>=0.9.9",
+    "fitz>=0.0.1.dev2",
+    "openai>=2.53.0",
+    "pdfplumber>=0.11.10",
+    "pymupdf>=1.28.2",
+    "python-docx>=1.2.0",
+    "python-pptx>=1.0.2",
+    "rank-bm25>=0.2.2",
+]
